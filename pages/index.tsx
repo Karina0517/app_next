@@ -113,3 +113,19 @@ export default function Home() {
     </div>
   );
 }
+
+// FizzBuzz
+for (let numIt:number = 1; numIt <= 100; numIt++){
+    if ((numIt % 5 == 0) && (numIt % 3 == 0)){
+        console.log("FizzBuzz")
+    }
+    else if (numIt % 5 == 0){
+        console.log("Buzz")
+    }
+    else if (numIt % 3 == 0){
+        console.log("Fizz")
+    }
+    else {
+        console.log(numIt)
+    }
+};
